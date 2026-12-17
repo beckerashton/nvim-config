@@ -147,6 +147,9 @@ vim.api.nvim_set_hl(0, 'NormalFloat', { bg = 'none' })
 vim.pack.add { 'https://github.com/folke/todo-comments.nvim' }
 require('todo-comments').setup { signs = false }
 
+-- Case-preserving substitutions with :Subvert (:S).
+vim.pack.add { 'https://github.com/tpope/vim-abolish' }
+
 -- [[ mini.nvim ]]
 --  A collection of various small independent plugins/modules
 vim.pack.add { 'https://github.com/nvim-mini/mini.nvim' }
